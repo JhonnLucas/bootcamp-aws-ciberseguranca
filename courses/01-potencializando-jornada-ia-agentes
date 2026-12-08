@@ -1,1 +1,293 @@
+# Como a Inteligência Artificial nasceu?
 
+Uma das grandes perguntas sobre IA é: **quando os computadores serão capazes de imitar seres humanos de forma tão precisa que se tornará impossível distinguir entre ambos?**
+
+Essa questão está presente desde os primeiros estudos sobre inteligência artificial e aparece em obras como:
+
+- **Alan Turing — “O Jogo da Imitação”**
+- **Blade Runner**, com a pergunta: *“Androides sonham com ovelhas elétricas?”*
+
+### O Jogo da Imitação
+
+Alan Turing propôs que, se uma máquina conseguisse conversar de modo indistinguível de um ser humano, ela poderia ser considerada inteligente.
+
+A ideia era observar se havia **padrões de fala e respostas** nas conversas. Assim, surgiu a pergunta:
+
+> É possível que um robô se passe por um humano?
+
+### John McCarthy e a IA
+
+**John McCarthy** foi um dos responsáveis por popularizar o termo **Inteligência Artificial**.
+
+A proposta inicial era tentar responder perguntas simulando uma conversa, utilizando um banco de perguntas e respostas — porém, de uma forma um pouco mais inteligente.
+
+### ELIZA — o primeiro chatbot
+
+Em **1966**, **Joseph Weizenbaum** criou o **ELIZA**, considerado o primeiro chatbot do mundo.
+
+O ELIZA utilizava a própria língua falada pela pessoa — na época, principalmente o inglês — para se comunicar com a máquina. Isso facilitou a interação entre seres humanos e computadores.
+
+Características do ELIZA:
+
+- Conversava por meio de texto.
+- Utilizava padrões de fala e substituição de palavras.
+- A cada conversa, enriquecia seu vocabulário.
+- Funcionava de forma semelhante a uma criança aprendendo: absorvia mensagens e criava um “dicionário próprio”.
+
+Esse processo de aprendizado a partir de dados é chamado de **Machine Learning**, ou **Aprendizado de Máquina**.
+
+> A tendência de tratar ferramentas de IA como pessoas reais já era discutida naquela época.
+
+Esse tema também aparece no filme **Her** (2013), no qual o protagonista se apaixona por uma inteligência artificial.
+
+## Linguagem Natural
+
+**Linguagem Natural** é a capacidade de conversar com uma ferramenta — como o **ChatGPT** — usando a própria língua nativa, sem precisar programar códigos.
+
+Exemplo:
+
+- Em vez de escrever um programa para pedir informações, você pode simplesmente perguntar em português.
+- A IA interpreta o texto e gera uma resposta.
+
+Um dos primeiros mecanismos utilizados era a **substituição de palavras por padrões**.
+
+### PARRY — 1972
+
+Em **1972**, **Kenneth Colby**, pesquisador da Universidade de Stanford, criou o **PARRY**.
+
+O PARRY era uma versão mais sofisticada do ELIZA. Colby era psiquiatra e a ideia era simular conversas entre pacientes e psiquiatras.
+
+O funcionamento era baseado em:
+
+- Transformar conversas em texto.
+- Armazenar padrões de respostas.
+- Utilizar esse conhecimento em conversas futuras.
+
+> O PARRY era treinado; ele não “ficava bom do nada”. Conforme aumentava seu banco de dados, suas respostas se tornavam mais sofisticadas.
+
+### O primeiro livro escrito por um computador
+
+Em **1984**, foi publicado **The Policeman’s Beard Is Half Constructed**, um livro de prosa e poesia surrealista.
+
+Ele foi comercializado como o **primeiro livro escrito por um computador**. O “autor” era o programa chamado **Racter**.
+
+## Modelos de linguagem
+
+### IBM Watson — 2010
+
+Em **2010**, a IBM criou o **Watson**, um sistema de inteligência artificial focado em:
+
+- Processamento de linguagem natural.
+- Treinamento com vocabulários.
+- Compreensão de conversas complexas.
+
+Essa área é chamada de **PLN — Processamento de Linguagem Natural**.
+
+### Celulares e o modelo T9
+
+Os antigos celulares utilizavam o modelo **T9**, no qual era necessário pressionar várias vezes uma mesma tecla para digitar uma letra.
+
+Com o tempo, o sistema passou a sugerir palavras para completar textos utilizando **probabilidade**.
+
+### ChatGPT — 2018
+
+O **ChatGPT** representa uma evolução dos modelos de linguagem, permitindo conversas mais naturais, contextualizadas e completas.
+
+## Como uma IA é treinada?
+
+Uma inteligência artificial começa “zerada”, sem uma base de conhecimento pronta.
+
+Para aprender, ela precisa de:
+
+- **Parâmetros de reconhecimento**
+- **Reforços positivos e negativos**
+- **Grandes volumes de dados**
+- **Exemplos e contextos**
+
+### Exemplo: reconhecer uma maçã
+
+Para ensinar uma IA a reconhecer uma maçã, são utilizadas diversas fotos e formatos diferentes de maçãs.
+
+Durante o treinamento, o modelo cria **parâmetros de reconhecimento**, armazenados como **tokens**, que ajudam a identificar padrões.
+
+A IA utiliza probabilidade para definir qual é a resposta mais correta.
+
+> No início, a IA é “burra”. Conforme é treinada, ela se torna mais refinada e precisa — de forma semelhante a um bebê que aprende associando informações ao longo do tempo.
+
+### Quanto mais dados, melhor?
+
+Em geral, quanto maior o número de:
+
+- Parâmetros
+- Dados de treinamento
+- Exemplos disponíveis
+
+maior tende a ser a qualidade e o refinamento das respostas.
+
+Por isso existem os chamados **modelos especialistas**, treinados para atuar em áreas ou tarefas específicas.
+
+## O que significa “artificial”?
+
+A palavra **artificial** pode significar:
+
+1. Algo produzido pela mão do homem, e não pela natureza; postiço.
+2. Algo que envolve artifício.
+3. Algo em que há dissimulação; fingido.
+
+## LLMs e SLMs
+
+### LLM
+
+**LLM** significa **Large Language Model**, ou **Grande Modelo de Linguagem**.
+
+É um tipo de inteligência artificial treinado com enormes volumes de texto para:
+
+- Entender linguagem humana.
+- Analisar textos.
+- Gerar respostas e conteúdos.
+
+Na prática, um LLM funciona prevendo quais palavras ou partes de palavras — os **tokens** — têm maior probabilidade de vir em seguida, com base no contexto.
+
+### SLM
+
+**SLM** significa **Small Language Model**, ou **Pequeno Modelo de Linguagem**.
+
+Os SLMs são:
+
+- Mais leves.
+- Com menos parâmetros.
+- Indicados para tarefas que não exigem modelos muito grandes.
+
+### Open source
+
+Modelos **open source** são LLMs que podem ser utilizados, estudados e adaptados por outras pessoas.
+
+Muitos deles já foram treinados por outras equipes utilizando máquinas poderosas. Alguém pode treinar um modelo do zero até que ele se torne especialista em um determinado assunto.
+
+## Deep Learning
+
+### Diferença entre os conceitos
+
+| Conceito | Definição |
+|---|---|
+| **Inteligência Artificial** | Tenta imitar a inteligência humana, incluindo a capacidade de se comunicar |
+| **Machine Learning** | Utiliza modelos matemáticos para simular aprendizado |
+| **Deep Learning** | Aprendizado profundo, inspirado em redes neurais artificiais |
+
+### Como funciona o Deep Learning
+
+O **Deep Learning** funciona como uma rede de neurônios artificiais.
+
+Em vez de apenas responder perguntas, ele consegue:
+
+- Analisar contextos.
+- Associar informações.
+- Criar conexões entre diferentes dados.
+- Reconhecer padrões complexos.
+
+Isso gera um efeito de rede: a IA “vê” coisas e as relaciona com outras informações.
+
+### Multimodalidade
+
+IAs **multimodais** são capazes de trabalhar com diferentes tipos de conteúdo:
+
+- Texto
+- Áudio
+- Imagem
+- Vídeo
+
+### Conexões neurais
+
+As **conexões neurais** são a base do funcionamento do Deep Learning. Elas permitem que o modelo associe informações e aprenda padrões cada vez mais complexos.
+
+### Inferência
+
+**Inferência** é um processo de raciocínio no qual se chega a uma conclusão — ou seja, a um conhecimento desconhecido — a partir de premissas ou observações consideradas verdadeiras.
+
+## A era da IA Generativa
+
+A **IA Generativa**, também chamada de **Generative AI** ou **Gen AI**, é capaz de **gerar e criar coisas novas**.
+
+Por isso, hoje as IAs não são utilizadas apenas para reconhecer padrões ou apresentar catálogos. Elas também podem criar:
+
+- Textos
+- Imagens
+- Áudios
+- Vídeos
+- Códigos
+- Músicas
+
+Vivemos a era **multimodal**, com IAs especializadas em diferentes tipos de mídia.
+
+### Vibe Coding
+
+**Vibe Coding** é desenvolver em conjunto com a IA, utilizando-a como um copiloto.
+
+A pessoa descreve o que deseja criar e a IA ajuda a escrever, corrigir ou melhorar o código.
+
+### Vibe Writing
+
+**Vibe Writing** é escrever livros ou textos em conjunto com a IA.
+
+A IA pode ajudar na criação de ideias, estrutura, revisão e produção do conteúdo.
+
+## Novas profissões
+
+Com a evolução da IA, surgiram novas profissões que antes não existiam.
+
+### Prompt Engineer
+
+O **Prompt Engineer**, ou **Engenheiro de Prompts**, é um profissional especializado em escrever prompts com contextos completos.
+
+Seu objetivo é:
+
+- Direcionar a IA.
+- Explorar ao máximo suas capacidades.
+- Resolver desafios específicos.
+- Gerar resultados mais precisos e úteis.
+
+## IA, investigação e segurança
+
+Hoje, é cada vez mais difícil identificar conteúdos criados por IA, pois os modelos estão melhorando e replicando padrões humanos.
+
+Na área policial e de inteligência, existem frentes voltadas para:
+
+- **Cibersegurança + IA**
+- **Perícia forense digital**
+- **Identificação de conteúdos gerados por IA**
+
+Profissionais forenses podem analisar:
+
+- Marcas d’água ocultas.
+- Padrões de movimento.
+- Padrões de comunicação.
+- Vestígios digitais em conteúdos gerados artificialmente.
+
+## Recuperação e criação de mídias
+
+Atualmente, é possível criar ou recuperar trechos de mídias perdidas utilizando IA.
+
+Também é possível recriar conteúdos, como:
+
+- E-books.
+- Livros de colorir.
+- Imagens.
+- Áudios.
+- Vídeos.
+
+Muitas vezes, já não é simples distinguir se uma obra foi feita por um artista humano ou por uma IA.
+
+## Automação e agentes de IA
+
+A IA também está sendo utilizada para:
+
+- Automatizar processos.
+- Criar agentes autônomos.
+- Executar tarefas repetitivas.
+- Auxiliar na tomada de decisões.
+
+Estamos vivendo uma revolução histórica na tecnologia, com impactos em todas as áreas.
+
+## Pergunta final
+
+> **O que você vai construir agora que tem o poder ilimitado nas suas mãos e a única limitação é a sua imaginação?**
