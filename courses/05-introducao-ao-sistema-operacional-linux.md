@@ -1,5 +1,5 @@
 
-# Aula 01 — Introdução ao Sistema Operacional Linux 🐧
+# Introdução ao Sistema Operacional Linux 🐧
 
 > Anotações pessoais do módulo **Introdução ao Sistema Operacional Linux**, ministrado por Denilson Bonatti (Tech Lead na DIO).
 
