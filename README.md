@@ -10,7 +10,7 @@ Repositório da minha jornada no bootcamp **AWS - Cibersegurança** da [DIO](htt
 | # | Módulo | Atividades | Status |
 |---|--------|-----------|--------|
 | 1 | Potencializando Sua Jornada com IA e Agentes | 5 | ✅ |
-| 2 | Linux para Cibersegurança: Terminal, Usuários, Permissões | 5 | ⏳ |
+| 2 | Linux para Cibersegurança: Terminal, Usuários, Permissões | 5 | ✅ |
 | 3 | Fundamentos de Cibersegurança: Ameaças, Redes, Kali Linux | 4 | ⏳ |
 | 4 | Segurança na AWS: IAM, GuardDuty, KMS | 5 | ⏳ |
 | 5 | Pentest e Hacking Ético: OSINT, Nmap, Força Bruta | 6 | ⏳ |
